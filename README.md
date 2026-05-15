@@ -1,6 +1,6 @@
 # Laboratorio 10 - Modelos Generativos con Stable Diffusion
 
-Este proyecto permite ejecutar la **Task 1** del Laboratorio 10 de Visión por Computadora.  
+Este proyecto permite ejecutar la **Task 1** del Laboratorio 10 de Visión por Computadora.
 El objetivo es observar cómo un modelo de difusión va eliminando ruido dentro del **espacio latente** y cómo la imagen evoluciona paso a paso antes de ser convertida a píxeles por el VAE.
 
 El código utiliza:
@@ -111,8 +111,6 @@ pip install diffusers transformers accelerate safetensors pillow matplotlib hugg
 
 ## 5. Iniciar sesión en Hugging Face
 
-Algunos modelos pueden pedir autenticación de Hugging Face.
-
 Primero crear una cuenta en:
 
 ```text
@@ -187,7 +185,7 @@ print(dispositivo)
 
 ### Nota importante
 
-Para el laboratorio, el enunciado solicita enviar el modelo a GPU usando `cuda`.  
+Para el laboratorio, el enunciado solicita enviar el modelo a GPU usando `cuda`.
 Por eso, la opción ideal es usar una computadora con GPU NVIDIA o Google Colab con GPU NVIDIA.
 
 En Mac puede correr con `mps`, pero técnicamente no sería CUDA.
@@ -343,7 +341,7 @@ hf auth login
 
 ### En Mac no funciona CUDA
 
-Es normal. Mac no usa CUDA.  
+Es normal. Mac no usa CUDA.
 Debe usarse `mps` si está disponible:
 
 ```python
@@ -365,5 +363,5 @@ Opción alternativa: Google Colab con GPU NVIDIA
 Mac: posible con MPS, pero no cumple exactamente con CUDA
 ```
 
-Con una GPU potente, el proceso será más estable, rápido y con menos errores de memoria.  
+Con una GPU potente, el proceso será más estable, rápido y con menos errores de memoria.
 Con una GPU limitada, todavía es posible ejecutar el laboratorio, pero se deben activar optimizaciones de memoria y cerrar programas pesados.
