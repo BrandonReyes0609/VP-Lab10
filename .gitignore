@@ -1,0 +1,47 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Variables de entorno y tokens
+.env
+.env.local
+*.token
+
+# Archivos pesados de modelos
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Caché de Hugging Face o modelos descargados
+.cache/
+huggingface/
+models/
+
+# Salidas generadas
+salidas_task1/
+outputs/
+resultados/
+
+# Imágenes generadas, opcional
+#*.png
+#*.jpg
+#*.jpeg
+
+# Archivos del sistema
+#.DS_Store
+#Thumbs.db
+
+# VS Code
+.vscode/
